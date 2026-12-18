@@ -155,3 +155,9 @@
 .request-panel code, .request-panel dd { overflow-wrap: anywhere; }
 .request-panel dd { margin: 4px 0 16px; }
 .request-panel textarea { width: 100%; min-width: 0; padding: 12px; border: 1px solid #b9c8d9; border-radius: 8px; font: inherit; overflow-wrap: anywhere; }
+
+/* SEP-1 issuer domain check: informational only (#70). */
+.asset-domain-check { display: grid; gap: 6px; margin-top: 6px; padding: 10px; border: 1px solid #dce4ed; border-radius: 8px; background: #f8fafc; font-size: .66rem; line-height: 1.45; overflow-wrap: anywhere; }
+.asset-domain-check p { margin: 0; }
+.asset-domain-check__intro { color: var(--muted); }
+.asset-domain-check .refresh-button { justify-self: start; }
